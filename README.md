@@ -46,8 +46,8 @@ glib2
 ## Quick Install
 
 ```bash
-git clone https://github.com/djkido316/universal-downloader-gtk3.git
-cd universal-downloader-gtk3
+git clone https://github.com/djkido316/Universal-Downloader-GTK3.git
+cd Universal-Downloader-GTK3
 chmod +x install.sh
 ./install.sh
 ```
