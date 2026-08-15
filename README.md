@@ -39,27 +39,3 @@ libnotify
 gcc
 pkg-config
 glib2
-
----
-
-## Installation
-
-git clone https://github.com/djkido316/universal-downloader.git
-cd universal-downloader
-
-chmod +x install.sh
-./install.sh
-
-## Manual Installation
-
-git clone https://github.com/djkido316/universal-downloader.git
-cd universal-downloader
-
-make -j"$(nproc)"
-
-./universal-downloader
-
-
-## License
-MIT © djkido316
-
