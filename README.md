@@ -30,7 +30,17 @@ A lightweight GUI download manager for Linux supporting YouTube, GitHub, Flathub
 ## Dependencies
 
 ```bash
-sudo pacman -S gtk3 aria2 yt-dlp git flatpak libnotify gcc pkg-config glib2
+gtk3
+aria2
+yt-dlp
+git
+flatpak
+libnotify
+gcc
+pkg-config
+glib2
+
+---
 
 ## Installation
 
