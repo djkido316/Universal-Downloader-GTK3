@@ -39,3 +39,11 @@ libnotify
 gcc
 pkg-config
 glib2
+```
+
+## Quick Install
+
+git clone https://github.com/djkido316/universal-downloader.git
+cd universal-downloader
+chmod +x install.sh
+./install.sh
