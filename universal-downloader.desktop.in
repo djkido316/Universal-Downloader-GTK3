@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Universal Downloader
+Comment=Download YouTube videos, Flathub apps, GitHub repos, torrents, and direct links
+Exec=@BINDIR@/universal-downloader
+Icon=@ICONDIR@/universal-downloader.png
+Terminal=false
+Categories=Network;FileTransfer;
+StartupWMClass=universal-downloader
