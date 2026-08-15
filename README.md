@@ -1,12 +1,9 @@
-![Universal Downloader](screenshots/universal-downloader.png)
-
----
-
-## Description 
-
-A lightweight GTK3 download manager for Linux supporting YouTube, GitHub, Flathub, torrents, and direct downloads.
-
----
+<p align="center">
+  <img src="screenshots/universal-downloader.png" alt="Universal Downloader">
+</p>
+<p align="center">
+  <strong>A lightweight GTK3 download manager for Linux supporting YouTube, GitHub, Flathub, torrents, and direct downloads.</strong>
+</p>
 
 ## Features
 
