@@ -8,28 +8,30 @@ A lightweight GUI download manager for Linux supporting YouTube, GitHub, Flathub
 
 ## Features
 
-- YouTube videos (yt-dlp)
-- GitHub repos (git clone)
-- Flatpak apps
-- Torrents/magnets (aria2c)
-- Direct downloads (aria2c)
+- YouTube videos via `yt-dlp`
+- GitHub repositories via `git clone`
+- Flatpak applications
+- Torrents and magnet links via `aria2c`
+- Direct downloads via `aria2c`
 - Progress bar with percentage
 - One-click clipboard paste
-- Desktop notifications (libnotify)
+- Desktop notifications via `libnotify`
 
 ---
 
 ## Screenshots
 
 ![Main Interface](screenshots/main-interface.png)
+
 ![Download Progress](screenshots/download-progress.png)
+
 ![Download Complete](screenshots/download-complete.png)
 
 ---
 
 ## Dependencies
 
-```bash
+```text
 gtk3
 aria2
 yt-dlp
@@ -43,7 +45,40 @@ glib2
 
 ## Quick Install
 
-git clone https://github.com/djkido316/universal-downloader.git
-cd universal-downloader
+```bash
+git clone https://github.com/djkido316/universal-downloader-gtk3.git
+cd universal-downloader-gtk3
 chmod +x install.sh
 ./install.sh
+```
+
+## Usage
+
+Launch the application:
+
+```bash
+./universal-downloader
+```
+
+1. Paste a URL into the text field.
+2. Click **Download**.
+3. Monitor the download progress using the progress bar.
+4. Click **Cancel** to stop a running download.
+
+---
+
+## Supported URL Types
+
+| Type | Example |
+|---|---|
+| YouTube | `https://youtube.com/watch?v=...` |
+| GitHub | `https://github.com/user/repo` |
+| Flathub | `https://flathub.org/apps/org.app.id` |
+| Torrent | `magnet:?xt=urn:btih:...` |
+| Direct | `https://example.com/file.zip` |
+
+---
+
+## License
+
+MIT © [djkido316](https://github.com/djkido316)
