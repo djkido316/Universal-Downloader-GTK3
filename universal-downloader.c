@@ -788,10 +788,10 @@ activate(GtkApplication *gtk_app, gpointer user_data)
     AppWidgets *app = g_new0(AppWidgets, 1);
 
     const gchar *home = g_get_home_dir();
-    app->download_dir = g_build_filename(home, "Downloads", NULL);
-    app->torrent_dir  = g_build_filename(home, "Downloads", "torrents", NULL);
-    app->youtube_dir  = g_build_filename(home, "youtube", NULL);
-    app->github_dir   = g_build_filename(home, "github", NULL);
+    app->download_dir = g_build_filename(home, "UD3", "Downloads", NULL);
+    app->torrent_dir  = g_build_filename(home, "UD3", "Torrents", NULL);
+    app->youtube_dir  = g_build_filename(home, "UD3", "Youtube", NULL);
+    app->github_dir   = g_build_filename(home, "UD3", "Github", NULL);
     ensure_dirs(app);
 
     apply_css();
